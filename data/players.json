@@ -48,7 +48,7 @@
     "full_name": "Tre Tucker",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795487422128,
+    "news_updated": 1796056851776,
     "position": "WR",
     "practice_participation": null,
     "team": "LV"
@@ -87,13 +87,13 @@
     "news_updated": 1795481420996,
     "position": "QB",
     "practice_participation": null,
-    "team": null
+    "team": "BUF"
   },
   "10218": {
     "full_name": "Xavier Hutchinson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795878032644,
+    "news_updated": 1796007646508,
     "position": "WR",
     "practice_participation": null,
     "team": "HOU"
@@ -102,7 +102,7 @@
     "full_name": "Chris Rodriguez Jr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795885233433,
+    "news_updated": 1796022647893,
     "position": "RB",
     "practice_participation": null,
     "team": "JAX"
@@ -165,7 +165,7 @@
     "full_name": "Andrei Iosivas",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795971341765,
+    "news_updated": 1795995644467,
     "position": "WR",
     "practice_participation": null,
     "team": "CIN"
@@ -192,7 +192,7 @@
     "full_name": "Rashee Rice",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795757121982,
+    "news_updated": 1795988444519,
     "position": "WR",
     "practice_participation": null,
     "team": "KC"
@@ -244,9 +244,9 @@
   },
   "10234": {
     "full_name": "Derius Davis",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1794190524108,
+    "injury_body_part": "Concussion",
+    "injury_status": "Out",
+    "news_updated": 1795993244016,
     "position": "WR",
     "practice_participation": null,
     "team": "LAC"
@@ -264,7 +264,7 @@
     "full_name": "Dalton Kincaid",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795757422060,
+    "news_updated": 1795997145463,
     "position": "TE",
     "practice_participation": null,
     "team": "BUF"
@@ -883,9 +883,9 @@
   },
   "10892": {
     "full_name": "Will Anderson Jr.",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795233352137,
+    "injury_body_part": "Eye",
+    "injury_status": "Questionable",
+    "news_updated": 1796076945257,
     "position": "DL",
     "practice_participation": null,
     "team": "HOU"
@@ -937,9 +937,9 @@
   },
   "10898": {
     "full_name": "Tuli Tuipulotu",
-    "injury_body_part": "Appendix",
-    "injury_status": "Questionable",
-    "news_updated": 1795829728558,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1795982442951,
     "position": "DL",
     "practice_participation": null,
     "team": "LAC"
@@ -1002,7 +1002,7 @@
     "full_name": "Brian Branch",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795492821874,
+    "news_updated": 1795978842401,
     "position": "DB",
     "practice_participation": null,
     "team": "DET"
@@ -1101,7 +1101,7 @@
     "full_name": "Kobie Turner",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795652411587,
+    "news_updated": 1795977642330,
     "position": "DT",
     "practice_participation": null,
     "team": "LAR"
@@ -1182,7 +1182,7 @@
     "full_name": "Byron Young",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795492221674,
+    "news_updated": 1795977042337,
     "position": "DL",
     "practice_participation": null,
     "team": "PHI"
@@ -1299,7 +1299,7 @@
     "full_name": "Jake Moody",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794888041467,
+    "news_updated": 1795989044905,
     "position": "K",
     "practice_participation": null,
     "team": "ATL"
@@ -1450,9 +1450,9 @@
   },
   "10953": {
     "full_name": "Chandler Zavala",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1794704113932,
+    "injury_body_part": "Hamstring",
+    "injury_status": "Questionable",
+    "news_updated": 1795985143075,
     "position": "G",
     "practice_participation": null,
     "team": "TEN"
@@ -1470,7 +1470,7 @@
     "full_name": "Chad Ryland",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795481120188,
+    "news_updated": 1796056251934,
     "position": "K",
     "practice_participation": null,
     "team": "ARI"
@@ -1504,9 +1504,9 @@
   },
   "10959": {
     "full_name": "Anthony Bradford",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795833328962,
+    "injury_body_part": "Knee",
+    "injury_status": "Questionable",
+    "news_updated": 1795994744212,
     "position": "OL",
     "practice_participation": null,
     "team": "SEA"
@@ -2107,9 +2107,9 @@
   },
   "11022": {
     "full_name": "Kendall Williamson",
-    "injury_body_part": "Calf",
-    "injury_status": "Questionable",
-    "news_updated": 1795833328956,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1795983642867,
     "position": "DB",
     "practice_participation": null,
     "team": "LAC"
@@ -4168,9 +4168,9 @@
   },
   "11248": {
     "full_name": "Chris Stoll",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": null,
+    "injury_body_part": "Undisclosed",
+    "injury_status": "Questionable",
+    "news_updated": 1795995344196,
     "position": "LS",
     "practice_participation": null,
     "team": "SEA"
@@ -4200,7 +4200,7 @@
     "news_updated": 1795765524065,
     "position": "LB",
     "practice_participation": null,
-    "team": null
+    "team": "NE"
   },
   "11252": {
     "full_name": "Christian Young",
@@ -4287,7 +4287,7 @@
     "full_name": "Andre Szmyt",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795877132476,
+    "news_updated": 1796058351479,
     "position": "K",
     "practice_participation": null,
     "team": "CLE"
@@ -4593,7 +4593,7 @@
     "full_name": "Tommy DeVito",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795968341007,
+    "news_updated": 1796051450886,
     "position": "QB",
     "practice_participation": null,
     "team": "NE"
@@ -4719,7 +4719,7 @@
     "full_name": "Xavier Gipson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794894042787,
+    "news_updated": 1796052949861,
     "position": "WR",
     "practice_participation": null,
     "team": "NYG"
@@ -5068,8 +5068,8 @@
   },
   "11343": {
     "full_name": "Starling Thomas V",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1790209532436,
     "position": "CB",
     "practice_participation": null,
@@ -5860,9 +5860,9 @@
   },
   "11429": {
     "full_name": "Kaevon Merriweather",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1791905148204,
+    "injury_body_part": "Foot",
+    "injury_status": "Questionable",
+    "news_updated": 1795982442976,
     "position": "DB",
     "practice_participation": null,
     "team": "JAX"
@@ -5914,9 +5914,9 @@
   },
   "11435": {
     "full_name": "Emanuel Wilson",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1794772830298,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
+    "news_updated": 1795983042791,
     "position": "RB",
     "practice_participation": null,
     "team": "SEA"
@@ -5955,7 +5955,7 @@
     "news_updated": 1795912836014,
     "position": "RB",
     "practice_participation": null,
-    "team": null
+    "team": "LAC"
   },
   "1144": {
     "full_name": "Cole Beasley",
@@ -5978,7 +5978,7 @@
   "11441": {
     "full_name": "Thomas Incoom",
     "injury_body_part": "Calf",
-    "injury_status": "IR",
+    "injury_status": "Questionable",
     "news_updated": 1795764923982,
     "position": "LB",
     "practice_participation": null,
@@ -6688,8 +6688,8 @@
   },
   "11516": {
     "full_name": "T.J. Bass",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Knee",
+    "injury_status": "Questionable",
     "news_updated": 1773802837098,
     "position": "OL",
     "practice_participation": null,
@@ -7077,7 +7077,7 @@
     "full_name": "Michael Penix Jr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795969841283,
+    "news_updated": 1796064350725,
     "position": "QB",
     "practice_participation": null,
     "team": "ATL"
@@ -7104,7 +7104,7 @@
     "full_name": "Spencer Rattler",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1792932606205,
+    "news_updated": 1796078145126,
     "position": "QB",
     "practice_participation": null,
     "team": "NO"
@@ -7113,7 +7113,7 @@
     "full_name": "Bo Nix",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795884033019,
+    "news_updated": 1796047850772,
     "position": "QB",
     "practice_participation": null,
     "team": "DEN"
@@ -7131,7 +7131,7 @@
     "full_name": "J.J. McCarthy",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795885833258,
+    "news_updated": 1795998945578,
     "position": "QB",
     "practice_participation": null,
     "team": "NYG"
@@ -7140,7 +7140,7 @@
     "full_name": "Jayden Daniels",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795883133017,
+    "news_updated": 1796053851767,
     "position": "QB",
     "practice_participation": null,
     "team": "WAS"
@@ -7221,7 +7221,7 @@
     "full_name": "Braelon Allen",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795935337588,
+    "news_updated": 1796034349272,
     "position": "RB",
     "practice_participation": null,
     "team": "NYJ"
@@ -7230,7 +7230,7 @@
     "full_name": "Will Shipley",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795788926295,
+    "news_updated": 1796053249660,
     "position": "RB",
     "practice_participation": null,
     "team": "PHI"
@@ -7239,7 +7239,7 @@
     "full_name": "Audric Estime",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795971641581,
+    "news_updated": 1796055049966,
     "position": "RB",
     "practice_participation": null,
     "team": "NO"
@@ -7275,7 +7275,7 @@
     "full_name": "Jonathon Brooks",
     "injury_body_part": "Abdomen",
     "injury_status": "IR",
-    "news_updated": 1795894233981,
+    "news_updated": 1796074844934,
     "position": "RB",
     "practice_participation": null,
     "team": "CAR"
@@ -7428,7 +7428,7 @@
     "full_name": "AJ Barner",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795875632412,
+    "news_updated": 1796020247814,
     "position": "TE",
     "practice_participation": null,
     "team": "SEA"
@@ -7436,8 +7436,8 @@
   "11604": {
     "full_name": "Brock Bowers",
     "injury_body_part": "Ankle",
-    "injury_status": "Questionable",
-    "news_updated": 1795972841486,
+    "injury_status": "Out",
+    "news_updated": 1796077546752,
     "position": "TE",
     "practice_participation": null,
     "team": "LV"
@@ -7480,9 +7480,9 @@
   },
   "11610": {
     "full_name": "Malik Washington",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795875632343,
+    "injury_body_part": "Knee",
+    "injury_status": "Out",
+    "news_updated": 1796059251914,
     "position": "WR",
     "practice_participation": null,
     "team": "MIA"
@@ -7507,9 +7507,9 @@
   },
   "11617": {
     "full_name": "Malachi Corley",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1794968448308,
+    "injury_body_part": "Thigh",
+    "injury_status": "Questionable",
+    "news_updated": 1796018746545,
     "position": "WR",
     "practice_participation": null,
     "team": "CLE"
@@ -7518,7 +7518,7 @@
     "full_name": "Jalen McMillan",
     "injury_body_part": "Knee - PCL",
     "injury_status": "IR",
-    "news_updated": 1795899035862,
+    "news_updated": 1796076646453,
     "position": "WR",
     "practice_participation": null,
     "team": "TB"
@@ -7563,7 +7563,7 @@
     "full_name": "Xavier Worthy",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795757422063,
+    "news_updated": 1795989044920,
     "position": "WR",
     "practice_participation": null,
     "team": "KC"
@@ -7572,7 +7572,7 @@
     "full_name": "Adonai Mitchell",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795883132912,
+    "news_updated": 1796034649627,
     "position": "WR",
     "practice_participation": null,
     "team": "NYJ"
@@ -7590,7 +7590,7 @@
     "full_name": "Troy Franklin",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795917936255,
+    "news_updated": 1796048450892,
     "position": "WR",
     "practice_participation": null,
     "team": "DEN"
@@ -7599,7 +7599,7 @@
     "full_name": "Marvin Harrison Jr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795878632664,
+    "news_updated": 1796057150037,
     "position": "WR",
     "practice_participation": null,
     "team": "HOU"
@@ -7617,7 +7617,7 @@
     "full_name": "Roman Wilson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795902935251,
+    "news_updated": 1796049050661,
     "position": "WR",
     "practice_participation": null,
     "team": "PIT"
@@ -7626,7 +7626,7 @@
     "full_name": "Brian Thomas Jr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795886733258,
+    "news_updated": 1796022948264,
     "position": "WR",
     "practice_participation": null,
     "team": "JAX"
@@ -7635,7 +7635,7 @@
     "full_name": "Malik Nabers",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795887333288,
+    "news_updated": 1796049649308,
     "position": "WR",
     "practice_participation": null,
     "team": "NYG"
@@ -7653,7 +7653,7 @@
     "full_name": "Ladd McConkey",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795890333561,
+    "news_updated": 1796052650840,
     "position": "WR",
     "practice_participation": null,
     "team": "LAC"
@@ -7707,7 +7707,7 @@
     "full_name": "Jaylen Wright",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795875632355,
+    "news_updated": 1796035849428,
     "position": "RB",
     "practice_participation": null,
     "team": "MIA"
@@ -7741,9 +7741,9 @@
   },
   "11647": {
     "full_name": "Kimani Vidal",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795890033772,
+    "injury_body_part": "Knee",
+    "injury_status": "Questionable",
+    "news_updated": 1796052650827,
     "position": "RB",
     "practice_participation": null,
     "team": "LAC"
@@ -7752,7 +7752,7 @@
     "full_name": "Kedon Slovis",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795644611795,
+    "news_updated": 1796078745426,
     "position": "QB",
     "practice_participation": null,
     "team": "ARI"
@@ -7768,9 +7768,9 @@
   },
   "11650": {
     "full_name": "Luke McCaffrey",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795019152820,
+    "injury_body_part": "Neck",
+    "injury_status": "Out",
+    "news_updated": 1796070953179,
     "position": "WR",
     "practice_participation": null,
     "team": "WAS"
@@ -7797,7 +7797,7 @@
     "full_name": "Charlie Smyth",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795461617880,
+    "news_updated": 1795997745587,
     "position": "K",
     "practice_participation": null,
     "team": "NO"
@@ -7815,7 +7815,7 @@
     "full_name": "Tyrone Tracy Jr.",
     "injury_body_part": "Hamstring",
     "injury_status": "IR",
-    "news_updated": 1795033254293,
+    "news_updated": 1796074244673,
     "position": "RB",
     "practice_participation": null,
     "team": "NYG"
@@ -7860,7 +7860,7 @@
     "full_name": "Kirk Cousins",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795445117371,
+    "news_updated": 1796010945421,
     "position": "QB",
     "practice_participation": null,
     "team": "MIN"
@@ -7993,9 +7993,9 @@
   },
   "11674": {
     "full_name": "Tyler Nubin",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1792943107090,
+    "injury_body_part": "Concussion",
+    "injury_status": "Questionable",
+    "news_updated": 1795986043268,
     "position": "DB",
     "practice_participation": null,
     "team": "NYG"
@@ -8173,9 +8173,9 @@
   },
   "11693": {
     "full_name": "Max Melton",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1794606919591,
+    "injury_body_part": "Undisclosed",
+    "injury_status": "Questionable",
+    "news_updated": 1795996544439,
     "position": "DB",
     "practice_participation": null,
     "team": "ARI"
@@ -8209,9 +8209,9 @@
   },
   "11697": {
     "full_name": "Renardo Green",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795203611468,
+    "injury_body_part": "Knee",
+    "injury_status": "Questionable",
+    "news_updated": 1795996244306,
     "position": "DB",
     "practice_participation": null,
     "team": "SF"
@@ -8355,7 +8355,7 @@
     "full_name": "Ty'Ron Hopper",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794617719548,
+    "news_updated": 1795980342748,
     "position": "LB",
     "practice_participation": null,
     "team": "GB"
@@ -8452,9 +8452,9 @@
   },
   "11723": {
     "full_name": "Dominick Puni",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1788921622931,
+    "injury_body_part": "Knee",
+    "injury_status": "Questionable",
+    "news_updated": 1795997744521,
     "position": "OL",
     "practice_participation": null,
     "team": "SF"
@@ -8470,9 +8470,9 @@
   },
   "11725": {
     "full_name": "Jarrian Jones",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795655712149,
+    "injury_body_part": "Knee",
+    "injury_status": "Out",
+    "news_updated": 1796064352060,
     "position": "DB",
     "practice_participation": null,
     "team": "JAX"
@@ -8490,7 +8490,7 @@
     "full_name": "Payton Wilson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795494922024,
+    "news_updated": 1795979442613,
     "position": "LB",
     "practice_participation": null,
     "team": "PIT"
@@ -8598,7 +8598,7 @@
     "full_name": "Evan Williams",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795056056662,
+    "news_updated": 1795980342745,
     "position": "DB",
     "practice_participation": null,
     "team": "GB"
@@ -8975,8 +8975,8 @@
   "11779": {
     "full_name": "Tarheeb Still",
     "injury_body_part": "Ankle",
-    "injury_status": "Questionable",
-    "news_updated": 1795829128530,
+    "injury_status": "Out",
+    "news_updated": 1795982142694,
     "position": "DB",
     "practice_participation": null,
     "team": "LAC"
@@ -9039,7 +9039,7 @@
     "full_name": "Cam Little",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795971641571,
+    "news_updated": 1796023248250,
     "position": "K",
     "practice_participation": null,
     "team": "JAX"
@@ -9093,7 +9093,7 @@
     "full_name": "Will Reichard",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795481420377,
+    "news_updated": 1795990844693,
     "position": "K",
     "practice_participation": null,
     "team": "MIN"
@@ -9281,8 +9281,8 @@
   "11812": {
     "full_name": "Walter Rouse",
     "injury_body_part": "Concussion",
-    "injury_status": "Questionable",
-    "news_updated": 1795833328943,
+    "injury_status": "Out",
+    "news_updated": 1795984243062,
     "position": "OL",
     "practice_participation": null,
     "team": "NE"
@@ -9489,7 +9489,7 @@
     "full_name": "Devaughn Vele",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795882832883,
+    "news_updated": 1795997745600,
     "position": "WR",
     "practice_participation": null,
     "team": "NO"
@@ -9564,7 +9564,7 @@
     "news_updated": 1795944040689,
     "position": "LB",
     "practice_participation": null,
-    "team": null
+    "team": "TEN"
   },
   "11843": {
     "full_name": "Michael Barrett",
@@ -11368,8 +11368,8 @@
   },
   "12035": {
     "full_name": "Jamree Kromah",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1794961548752,
     "position": "DL",
     "practice_participation": null,
@@ -12774,7 +12774,7 @@
     "full_name": "Spencer Shrader",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795893333916,
+    "news_updated": 1795999846427,
     "position": "K",
     "practice_participation": null,
     "team": "IND"
@@ -14626,8 +14626,8 @@
   },
   "12384": {
     "full_name": "Kingsley Eguakun",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1786919417429,
     "position": "OL",
     "practice_participation": null,
@@ -15339,7 +15339,7 @@
     "full_name": "Dylan Sampson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794804333567,
+    "news_updated": 1796059250204,
     "position": "RB",
     "practice_participation": null,
     "team": "CLE"
@@ -15384,7 +15384,7 @@
     "full_name": "Woody Marks",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795878932611,
+    "news_updated": 1796022946569,
     "position": "RB",
     "practice_participation": null,
     "team": "HOU"
@@ -15445,9 +15445,9 @@
   },
   "12481": {
     "full_name": "Cam Skattebo",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795886433435,
+    "injury_body_part": "Calf",
+    "injury_status": "Questionable",
+    "news_updated": 1795998945564,
     "position": "RB",
     "practice_participation": null,
     "team": "NYG"
@@ -15465,7 +15465,7 @@
     "full_name": "Jack Bech",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795487422141,
+    "news_updated": 1796057151236,
     "position": "WR",
     "practice_participation": null,
     "team": "LV"
@@ -15490,9 +15490,9 @@
   },
   "12486": {
     "full_name": "Dillon Gabriel",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1794760828883,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
+    "news_updated": 1795997444676,
     "position": "QB",
     "practice_participation": null,
     "team": "CLE"
@@ -15519,7 +15519,7 @@
     "full_name": "RJ Harvey",
     "injury_body_part": "Knee",
     "injury_status": "IR",
-    "news_updated": 1795448116358,
+    "news_updated": 1796053549731,
     "position": "RB",
     "practice_participation": null,
     "team": "DEN"
@@ -15537,7 +15537,7 @@
     "full_name": "Corey Kiner",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794796233798,
+    "news_updated": 1796051451063,
     "position": "RB",
     "practice_participation": null,
     "team": "NE"
@@ -15546,7 +15546,7 @@
     "full_name": "Pat Bryant",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795823128027,
+    "news_updated": 1796054149723,
     "position": "WR",
     "practice_participation": null,
     "team": "DEN"
@@ -15555,7 +15555,7 @@
     "full_name": "Oronde Gadsden",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795533947266,
+    "news_updated": 1796053251224,
     "position": "TE",
     "practice_participation": null,
     "team": "LAC"
@@ -15564,16 +15564,16 @@
     "full_name": "Kyle McCord",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795875632365,
+    "news_updated": 1796035250291,
     "position": "QB",
     "practice_participation": null,
     "team": "MIA"
   },
   "12495": {
     "full_name": "Ollie Gordon II",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795900534564,
+    "injury_body_part": "Knee",
+    "injury_status": "Questionable",
+    "news_updated": 1796035849443,
     "position": "RB",
     "practice_participation": null,
     "team": "MIA"
@@ -15582,7 +15582,7 @@
     "full_name": "Tai Felton",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795811426941,
+    "news_updated": 1795990245116,
     "position": "WR",
     "practice_participation": null,
     "team": "MIN"
@@ -15600,7 +15600,7 @@
     "full_name": "Mason Taylor",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795883433018,
+    "news_updated": 1796034649617,
     "position": "TE",
     "practice_participation": null,
     "team": "NYJ"
@@ -15609,7 +15609,7 @@
     "full_name": "Elic Ayomanor",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795481120189,
+    "news_updated": 1796021748263,
     "position": "WR",
     "practice_participation": null,
     "team": "TEN"
@@ -15636,7 +15636,7 @@
     "full_name": "Matthew Golden",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795703417564,
+    "news_updated": 1796075444783,
     "position": "WR",
     "practice_participation": null,
     "team": "GB"
@@ -15645,7 +15645,7 @@
     "full_name": "Gunnar Helm",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795413913976,
+    "news_updated": 1796022048104,
     "position": "TE",
     "practice_participation": null,
     "team": "TEN"
@@ -15681,7 +15681,7 @@
     "full_name": "Harold Fannin Jr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795876532393,
+    "news_updated": 1796058051955,
     "position": "TE",
     "practice_participation": null,
     "team": "CLE"
@@ -15690,7 +15690,7 @@
     "full_name": "Omarion Hampton",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795889733571,
+    "news_updated": 1796052650850,
     "position": "RB",
     "practice_participation": null,
     "team": "LAC"
@@ -15708,16 +15708,16 @@
     "full_name": "Tre' Harris",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795891833672,
+    "news_updated": 1796052951441,
     "position": "WR",
     "practice_participation": null,
     "team": "LAC"
   },
   "12510": {
     "full_name": "Jalen Milroe",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1793837438798,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
+    "news_updated": 1795983342937,
     "position": "QB",
     "practice_participation": null,
     "team": "SEA"
@@ -15735,7 +15735,7 @@
     "full_name": "Quinshon Judkins",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795875632309,
+    "news_updated": 1796057751240,
     "position": "RB",
     "practice_participation": null,
     "team": "CLE"
@@ -15771,7 +15771,7 @@
     "full_name": "Colston Loveland",
     "injury_body_part": "Knee",
     "injury_status": "Out",
-    "news_updated": 1795890333561,
+    "news_updated": 1796063752054,
     "position": "TE",
     "practice_participation": null,
     "team": "CHI"
@@ -15780,7 +15780,7 @@
     "full_name": "Tyler Warren",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795903534794,
+    "news_updated": 1796012445458,
     "position": "TE",
     "practice_participation": null,
     "team": "IND"
@@ -15816,7 +15816,7 @@
     "full_name": "Cam Ward",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795544448226,
+    "news_updated": 1796021748312,
     "position": "QB",
     "practice_participation": null,
     "team": "TEN"
@@ -15834,7 +15834,7 @@
     "full_name": "Shedeur Sanders",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795556449394,
+    "news_updated": 1796066151060,
     "position": "QB",
     "practice_participation": null,
     "team": "CLE"
@@ -15852,7 +15852,7 @@
     "full_name": "Ashton Jeanty",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795856730777,
+    "news_updated": 1796056851791,
     "position": "RB",
     "practice_participation": null,
     "team": "LV"
@@ -15879,7 +15879,7 @@
     "full_name": "Travis Hunter",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795936837709,
+    "news_updated": 1796016046325,
     "position": "DB",
     "practice_participation": null,
     "team": "JAX"
@@ -15906,7 +15906,7 @@
     "full_name": "Jacory Croskey-Merritt",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795883132985,
+    "news_updated": 1796053851750,
     "position": "RB",
     "practice_participation": null,
     "team": "WAS"
@@ -15978,15 +15978,15 @@
     "full_name": "Chimere Dike",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795451416689,
+    "news_updated": 1796056850105,
     "position": "WR",
     "practice_participation": null,
     "team": "TEN"
   },
   "12541": {
     "full_name": "Dont'e Thornton Jr.",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1795378508501,
     "position": "WR",
     "practice_participation": null,
@@ -15996,7 +15996,7 @@
     "full_name": "Efton Chism III",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794967548166,
+    "news_updated": 1796052051181,
     "position": "WR",
     "practice_participation": null,
     "team": "NE"
@@ -16021,9 +16021,9 @@
   },
   "12545": {
     "full_name": "Tyler Shough",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795878932612,
+    "injury_body_part": "Shoulder",
+    "injury_status": "Questionable",
+    "news_updated": 1796069451194,
     "position": "QB",
     "practice_participation": null,
     "team": "NO"
@@ -16264,9 +16264,9 @@
   },
   "12571": {
     "full_name": "Mike Green",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795737320022,
+    "injury_body_part": "Undisclosed",
+    "injury_status": "Questionable",
+    "news_updated": 1795984543151,
     "position": "DL",
     "practice_participation": null,
     "team": "BAL"
@@ -16408,8 +16408,8 @@
   },
   "12587": {
     "full_name": "Joshua Farmer",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1780360241286,
     "position": "DL",
     "practice_participation": null,
@@ -16831,8 +16831,8 @@
   },
   "12631": {
     "full_name": "Upton Stout",
-    "injury_body_part": "Shoulder",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "news_updated": 1795821629187,
     "position": "CB",
     "practice_participation": null,
@@ -16849,9 +16849,9 @@
   },
   "12633": {
     "full_name": "Wyatt Milum",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1789000247974,
+    "injury_body_part": "Concussion",
+    "injury_status": "Questionable",
+    "news_updated": 1795982742837,
     "position": "OL",
     "practice_participation": null,
     "team": "JAX"
@@ -16860,7 +16860,7 @@
     "full_name": "Jordan Watkins",
     "injury_body_part": "Groin",
     "injury_status": "Out",
-    "news_updated": 1795821329181,
+    "news_updated": 1796078445244,
     "position": "WR",
     "practice_participation": null,
     "team": "SF"
@@ -16894,9 +16894,9 @@
   },
   "12638": {
     "full_name": "Quincy Riley",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1792697112860,
+    "injury_body_part": "Back",
+    "injury_status": "Questionable",
+    "news_updated": 1795981842671,
     "position": "CB",
     "practice_participation": null,
     "team": "NO"
@@ -16914,7 +16914,7 @@
     "full_name": "Justin Tucker",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795976142245,
+    "news_updated": 1796053249661,
     "position": "K",
     "practice_participation": null,
     "team": "KC"
@@ -16993,17 +16993,17 @@
   },
   "12648": {
     "full_name": "Cody Simon",
-    "injury_body_part": "Calf",
-    "injury_status": "Questionable",
-    "news_updated": 1795378208380,
+    "injury_body_part": "Shoulder",
+    "injury_status": "Out",
+    "news_updated": 1795993844005,
     "position": "LB",
     "practice_participation": null,
     "team": "ARI"
   },
   "12649": {
     "full_name": "C.J. West",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Knee",
+    "injury_status": "Questionable",
     "news_updated": 1795307159635,
     "position": "DT",
     "practice_participation": null,
@@ -17353,8 +17353,8 @@
   },
   "12686": {
     "full_name": "Chase Lundt",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1786758053377,
     "position": "OL",
     "practice_participation": null,
@@ -17381,8 +17381,8 @@
   "12689": {
     "full_name": "JJ Pegues",
     "injury_body_part": "Elbow",
-    "injury_status": "Questionable",
-    "news_updated": 1795664112636,
+    "injury_status": "Out",
+    "news_updated": 1795998944549,
     "position": "DT",
     "practice_participation": null,
     "team": "LV"
@@ -17616,7 +17616,7 @@
     "full_name": "Andy Borregales",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794797133813,
+    "news_updated": 1796052051163,
     "position": "K",
     "practice_participation": null,
     "team": "NE"
@@ -17661,7 +17661,7 @@
     "full_name": "Konata Mumpfield",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795706417927,
+    "news_updated": 1796053849772,
     "position": "WR",
     "practice_participation": null,
     "team": "LAR"
@@ -17758,8 +17758,8 @@
   },
   "12728": {
     "full_name": "Marcus Bryant",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1793756730026,
     "position": "OL",
     "practice_participation": null,
@@ -18174,7 +18174,7 @@
     "full_name": "DJ Uiagalelei",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795889733597,
+    "news_updated": 1796052650860,
     "position": "QB",
     "practice_participation": null,
     "team": "LAC"
@@ -18375,7 +18375,7 @@
     "news_updated": 1795571404251,
     "position": "OL",
     "practice_participation": null,
-    "team": null
+    "team": "PHI"
   },
   "12796": {
     "full_name": "Roman Parodie",
@@ -18820,8 +18820,8 @@
   },
   "12844": {
     "full_name": "Ricky Barber",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1793855441985,
     "position": "DT",
     "practice_participation": null,
@@ -19522,8 +19522,8 @@
   },
   "12919": {
     "full_name": "Elijah Simmons",
-    "injury_body_part": "Concussion",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "news_updated": 1795482020161,
     "position": "DL",
     "practice_participation": null,
@@ -20607,7 +20607,7 @@
     "news_updated": 1790123710099,
     "position": "OT",
     "practice_participation": null,
-    "team": null
+    "team": "LV"
   },
   "13036": {
     "full_name": "T.J. Jackson",
@@ -21511,9 +21511,9 @@
   },
   "13131": {
     "full_name": "Isas Waxter",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795377309096,
+    "injury_body_part": "Personal",
+    "injury_status": "Sus",
+    "news_updated": 1795980042397,
     "position": "DB",
     "practice_participation": null,
     "team": "LAC"
@@ -21916,9 +21916,9 @@
   },
   "13176": {
     "full_name": "Ale Kaho",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1764216321283,
+    "injury_body_part": "Hamstring",
+    "injury_status": "Questionable",
+    "news_updated": 1796002845076,
     "position": "LB",
     "practice_participation": null,
     "team": "WAS"
@@ -22710,7 +22710,7 @@
     "full_name": "Dohnte Meyers",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795566604878,
+    "news_updated": 1795998346221,
     "position": "WR",
     "practice_participation": null,
     "team": "CIN"
@@ -22755,7 +22755,7 @@
     "full_name": "Fernando Mendoza",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795574103834,
+    "news_updated": 1796056851807,
     "position": "QB",
     "practice_participation": null,
     "team": "LV"
@@ -22782,7 +22782,7 @@
     "full_name": "Carson Beck",
     "injury_body_part": "Back",
     "injury_status": "Out",
-    "news_updated": 1795801227577,
+    "news_updated": 1796076645090,
     "position": "QB",
     "practice_participation": null,
     "team": "ARI"
@@ -22800,7 +22800,7 @@
     "full_name": "Germie Bernard",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795842329770,
+    "news_updated": 1796049050670,
     "position": "WR",
     "practice_participation": null,
     "team": "PIT"
@@ -22845,7 +22845,7 @@
     "full_name": "Carnell Tate",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795643412315,
+    "news_updated": 1796021748278,
     "position": "WR",
     "practice_participation": null,
     "team": "TEN"
@@ -22863,7 +22863,7 @@
     "full_name": "Jordyn Tyson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795882533006,
+    "news_updated": 1795997745626,
     "position": "WR",
     "practice_participation": null,
     "team": "NO"
@@ -22890,7 +22890,7 @@
     "full_name": "Malachi Fields",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795888233470,
+    "news_updated": 1796056549984,
     "position": "WR",
     "practice_participation": null,
     "team": "NYG"
@@ -22899,7 +22899,7 @@
     "full_name": "Jadarian Price",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795875632403,
+    "news_updated": 1796022046420,
     "position": "RB",
     "practice_participation": null,
     "team": "SEA"
@@ -22908,7 +22908,7 @@
     "full_name": "Jeremiyah Love",
     "injury_body_part": "Ankle",
     "injury_status": "IR",
-    "news_updated": 1795806327900,
+    "news_updated": 1796077245133,
     "position": "RB",
     "practice_participation": null,
     "team": "ARI"
@@ -22917,7 +22917,7 @@
     "full_name": "Nicholas Singleton",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795970741578,
+    "news_updated": 1796056250059,
     "position": "RB",
     "practice_participation": null,
     "team": "TEN"
@@ -22998,7 +22998,7 @@
     "full_name": "Caleb Douglas",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795875632345,
+    "news_updated": 1796054749819,
     "position": "WR",
     "practice_participation": null,
     "team": "MIA"
@@ -23016,7 +23016,7 @@
     "full_name": "KC Concepcion Jr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795878332593,
+    "news_updated": 1796058051940,
     "position": "WR",
     "practice_participation": null,
     "team": "CLE"
@@ -23041,9 +23041,9 @@
   },
   "13301": {
     "full_name": "Antonio Williams",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795883433060,
+    "injury_body_part": "Knee",
+    "injury_status": "Questionable",
+    "news_updated": 1796063750598,
     "position": "WR",
     "practice_participation": null,
     "team": "WAS"
@@ -23079,15 +23079,15 @@
     "full_name": "Mike Washington Jr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795924236604,
+    "news_updated": 1796056851758,
     "position": "RB",
     "practice_participation": null,
     "team": "LV"
   },
   "13306": {
     "full_name": "Taylen Green",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1794158419661,
     "position": "QB",
     "practice_participation": null,
@@ -23250,7 +23250,7 @@
     "full_name": "Matt Hibner",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795452317026,
+    "news_updated": 1796005246125,
     "position": "TE",
     "practice_participation": null,
     "team": "BAL"
@@ -23313,7 +23313,7 @@
     "full_name": "Kenyon Sadiq",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795430416031,
+    "news_updated": 1796017546378,
     "position": "TE",
     "practice_participation": null,
     "team": "NYJ"
@@ -23367,7 +23367,7 @@
     "full_name": "Emmett Johnson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795770323006,
+    "news_updated": 1795987844479,
     "position": "RB",
     "practice_participation": null,
     "team": "KC"
@@ -23411,8 +23411,8 @@
   "13341": {
     "full_name": "Akheem Mesidor",
     "injury_body_part": "Ankle",
-    "injury_status": "Doubtful",
-    "news_updated": 1795828528577,
+    "injury_status": "Out",
+    "news_updated": 1795982442940,
     "position": "DL",
     "practice_participation": null,
     "team": "LAC"
@@ -23448,16 +23448,16 @@
     "full_name": "Jonah Coleman",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795884033018,
+    "news_updated": 1796047850755,
     "position": "RB",
     "practice_participation": null,
     "team": "DEN"
   },
   "13346": {
     "full_name": "Denzel Boston",
-    "injury_body_part": "Toe",
-    "injury_status": "Questionable",
-    "news_updated": 1795964440652,
+    "injury_body_part": "Quadriceps",
+    "injury_status": "Out",
+    "news_updated": 1795997144447,
     "position": "WR",
     "practice_participation": null,
     "team": "CLE"
@@ -23563,8 +23563,8 @@
   },
   "13358": {
     "full_name": "Anthony Lucas",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Undisclosed",
+    "injury_status": "Out",
     "news_updated": 1794120316611,
     "position": "DL",
     "practice_participation": null,
@@ -23574,7 +23574,7 @@
     "full_name": "Malachi Lawrence",
     "injury_body_part": "Ankle",
     "injury_status": "IR",
-    "news_updated": 1794090912818,
+    "news_updated": 1796071252923,
     "position": "DL",
     "practice_participation": null,
     "team": "DAL"
@@ -23608,9 +23608,9 @@
   },
   "13363": {
     "full_name": "David Bailey",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795573806174,
+    "injury_body_part": "Knee",
+    "injury_status": "Questionable",
+    "news_updated": 1796052649707,
     "position": "LB",
     "practice_participation": null,
     "team": "NYJ"
@@ -23644,18 +23644,18 @@
   },
   "13367": {
     "full_name": "Colton Hood",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1794361220899,
+    "injury_body_part": "Ankle",
+    "injury_status": "Questionable",
+    "news_updated": 1795985143048,
     "position": "DB",
     "practice_participation": null,
     "team": "NYG"
   },
   "13368": {
     "full_name": "Jermod McCoy",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1786577410807,
+    "injury_body_part": "Knee",
+    "injury_status": "Questionable",
+    "news_updated": 1796007045495,
     "position": "DB",
     "practice_participation": null,
     "team": "LV"
@@ -23691,7 +23691,7 @@
     "full_name": "Dillon Thieneman",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795494022043,
+    "news_updated": 1796005546486,
     "position": "DB",
     "practice_participation": null,
     "team": "CHI"
@@ -23736,7 +23736,7 @@
     "full_name": "Caleb Downs",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795493421990,
+    "news_updated": 1795977642345,
     "position": "DB",
     "practice_participation": null,
     "team": "DAL"
@@ -23780,8 +23780,8 @@
   "13380": {
     "full_name": "Brenen Thompson",
     "injury_body_part": "Hamstring",
-    "injury_status": "Doubtful",
-    "news_updated": 1795829428440,
+    "injury_status": "Out",
+    "news_updated": 1795981842643,
     "position": "WR",
     "practice_participation": null,
     "team": "LAC"
@@ -23916,7 +23916,7 @@
     "full_name": "Josh Cameron",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795885833259,
+    "news_updated": 1796052649706,
     "position": "WR",
     "practice_participation": null,
     "team": "JAX"
@@ -24105,7 +24105,7 @@
     "full_name": "Kaelon Black",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795935937739,
+    "news_updated": 1796050549417,
     "position": "RB",
     "practice_participation": null,
     "team": "SF"
@@ -24139,8 +24139,8 @@
   },
   "13418": {
     "full_name": "Robert Henry Jr.",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1793751029279,
     "position": "RB",
     "practice_participation": null,
@@ -24168,7 +24168,7 @@
     "full_name": "Eli Raridon",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794890741274,
+    "news_updated": 1796052051199,
     "position": "TE",
     "practice_participation": null,
     "team": "NE"
@@ -24229,9 +24229,9 @@
   },
   "13428": {
     "full_name": "Joey Aguilar",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1794772530238,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
+    "news_updated": 1795983942991,
     "position": "QB",
     "practice_participation": null,
     "team": "ARI"
@@ -24427,8 +24427,8 @@
   },
   "13449": {
     "full_name": "Francis Mauigoa",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Shoulder",
+    "injury_status": "Questionable",
     "news_updated": 1789848647506,
     "position": "OT",
     "practice_participation": null,
@@ -24519,7 +24519,7 @@
     "full_name": "Derrick Moore",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1789315855328,
+    "news_updated": 1795978242228,
     "position": "DE",
     "practice_participation": null,
     "team": "DET"
@@ -24661,9 +24661,9 @@
   },
   "13473": {
     "full_name": "Austin Barber",
-    "injury_body_part": "Knee",
-    "injury_status": "Questionable",
-    "news_updated": 1795833028770,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1795998044543,
     "position": "OT",
     "practice_participation": null,
     "team": "CLE"
@@ -24699,15 +24699,15 @@
     "full_name": "Colbie Young",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795569903722,
+    "news_updated": 1795998346203,
     "position": "WR",
     "practice_participation": null,
     "team": "CIN"
   },
   "13478": {
     "full_name": "Ephesians Prysock",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1789084229487,
     "position": "CB",
     "practice_participation": null,
@@ -24825,7 +24825,7 @@
     "full_name": "Wade Woodaz",
     "injury_body_part": "Ankle",
     "injury_status": "Questionable",
-    "news_updated": 1795976442020,
+    "news_updated": 1795981542893,
     "position": "LB",
     "practice_participation": null,
     "team": "HOU"
@@ -24868,9 +24868,9 @@
   },
   "13495": {
     "full_name": "Travis Burke",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1781623224870,
+    "injury_body_part": "Head",
+    "injury_status": "Questionable",
+    "news_updated": 1795989943613,
     "position": "OT",
     "practice_participation": null,
     "team": "LAC"
@@ -24976,8 +24976,8 @@
   },
   "13507": {
     "full_name": "Enrique Cruz Jr.",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1777148123014,
     "position": "OL",
     "practice_participation": null,
@@ -25129,8 +25129,8 @@
   },
   "13523": {
     "full_name": "Dalton Johnson",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1777610129984,
     "position": "DB",
     "practice_participation": null,
@@ -25156,8 +25156,8 @@
   },
   "13526": {
     "full_name": "Parker Brailsford",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1789781150751,
     "position": "C",
     "practice_participation": null,
@@ -25237,9 +25237,9 @@
   },
   "13535": {
     "full_name": "Logan Taylor",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1777153225238,
+    "injury_body_part": "Head",
+    "injury_status": "Questionable",
+    "news_updated": 1795993244018,
     "position": "G",
     "practice_participation": null,
     "team": "LAC"
@@ -25309,8 +25309,8 @@
   },
   "13543": {
     "full_name": "Dametrious Crownover",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1790306138393,
     "position": "OT",
     "practice_participation": null,
@@ -25381,8 +25381,8 @@
   },
   "13551": {
     "full_name": "Karson Sharar",
-    "injury_body_part": "Groin",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "news_updated": 1786155624392,
     "position": "LB",
     "practice_participation": null,
@@ -25435,9 +25435,9 @@
   },
   "13557": {
     "full_name": "Athan Kaliakmanis",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795479019768,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
+    "news_updated": 1795983042811,
     "position": "QB",
     "practice_participation": null,
     "team": "WAS"
@@ -25705,8 +25705,8 @@
   },
   "13586": {
     "full_name": "Jackson Kuwatch",
-    "injury_body_part": "Illness",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "news_updated": 1777160424110,
     "position": "LB",
     "practice_participation": null,
@@ -26497,9 +26497,9 @@
   },
   "13670": {
     "full_name": "Harrison Wallace III",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795539047596,
+    "injury_body_part": "Quadriceps",
+    "injury_status": "Questionable",
+    "news_updated": 1796056251949,
     "position": "WR",
     "practice_participation": null,
     "team": "ARI"
@@ -27057,7 +27057,7 @@
     "full_name": "Geno Smith",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795883433018,
+    "news_updated": 1796034049526,
     "position": "QB",
     "practice_participation": null,
     "team": "NYJ"
@@ -28047,7 +28047,7 @@
     "full_name": "Dominic Zvada",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795889733571,
+    "news_updated": 1795999246394,
     "position": "K",
     "practice_participation": null,
     "team": "NYG"
@@ -29307,7 +29307,7 @@
     "full_name": "Drew Stevens",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795883732982,
+    "news_updated": 1796054751099,
     "position": "K",
     "practice_participation": null,
     "team": "WAS"
@@ -30567,7 +30567,7 @@
     "full_name": "Travis Kelce",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795770322980,
+    "news_updated": 1795988444487,
     "position": "TE",
     "practice_participation": null,
     "team": "KC"
@@ -30630,7 +30630,7 @@
     "full_name": "Keenan Allen",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795448117584,
+    "news_updated": 1796054449748,
     "position": "WR",
     "practice_participation": null,
     "team": "SF"
@@ -31429,9 +31429,9 @@
   },
   "1686": {
     "full_name": "Tony Jefferson",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1788207615179,
+    "injury_body_part": "Head",
+    "injury_status": "Questionable",
+    "news_updated": 1795989343985,
     "position": "DB",
     "practice_participation": null,
     "team": "LAC"
@@ -32268,7 +32268,7 @@
     "full_name": "Chris Boswell",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795917336208,
+    "news_updated": 1796049050630,
     "position": "K",
     "practice_participation": null,
     "team": "PIT"
@@ -33337,9 +33337,9 @@
   },
   "2216": {
     "full_name": "Mike Evans",
-    "injury_body_part": "Achilles",
-    "injury_status": "Questionable",
-    "news_updated": 1795964141768,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1796021148087,
     "position": "WR",
     "practice_participation": null,
     "team": "SF"
@@ -33652,9 +33652,9 @@
   },
   "2311": {
     "full_name": "Leonard Williams",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795830628597,
+    "injury_body_part": "Undisclosed",
+    "injury_status": "Questionable",
+    "news_updated": 1795995944362,
     "position": "DE",
     "practice_participation": null,
     "team": "SEA"
@@ -34068,7 +34068,7 @@
     "full_name": "Ameer Abdullah",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1793987116059,
+    "news_updated": 1796022647882,
     "position": "RB",
     "practice_participation": null,
     "team": "JAX"
@@ -34284,7 +34284,7 @@
     "full_name": "Danielle Hunter",
     "injury_body_part": "Hamstring",
     "injury_status": "Out",
-    "news_updated": 1795827028546,
+    "news_updated": 1796077545143,
     "position": "DE",
     "practice_participation": null,
     "team": "HOU"
@@ -34608,7 +34608,7 @@
     "full_name": "Stefon Diggs",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795883132956,
+    "news_updated": 1796053851734,
     "position": "WR",
     "practice_participation": null,
     "team": "WAS"
@@ -35319,7 +35319,7 @@
     "full_name": "Josh Johnson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795801525913,
+    "news_updated": 1796055051754,
     "position": "QB",
     "practice_participation": null,
     "team": "ARI"
@@ -35949,7 +35949,7 @@
     "full_name": "Jason Myers",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795875632412,
+    "news_updated": 1796020247799,
     "position": "K",
     "practice_participation": null,
     "team": "SEA"
@@ -37578,7 +37578,7 @@
     "full_name": "Jalen Ramsey",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795571104541,
+    "news_updated": 1795978242228,
     "position": "CB",
     "practice_participation": null,
     "team": "PIT"
@@ -37648,9 +37648,9 @@
   },
   "3172": {
     "full_name": "DeForest Buckner",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1793136305620,
+    "injury_body_part": "Shoulder",
+    "injury_status": "Questionable",
+    "news_updated": 1795994144129,
     "position": "DT",
     "practice_participation": null,
     "team": "SF"
@@ -37866,7 +37866,7 @@
     "full_name": "Derrick Henry",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795895134034,
+    "news_updated": 1796001946215,
     "position": "RB",
     "practice_participation": null,
     "team": "BAL"
@@ -37927,8 +37927,8 @@
   },
   "3207": {
     "full_name": "Andrew Billings",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1790215232649,
     "position": "DT",
     "practice_participation": null,
@@ -37965,7 +37965,7 @@
     "full_name": "Hunter Henry",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794797133866,
+    "news_updated": 1796062850503,
     "position": "TE",
     "practice_participation": null,
     "team": "NE"
@@ -38316,7 +38316,7 @@
     "full_name": "Jacoby Brissett",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795893633921,
+    "news_updated": 1796000745923,
     "position": "QB",
     "practice_participation": null,
     "team": "BAL"
@@ -38406,7 +38406,7 @@
     "full_name": "Tyler Higbee",
     "injury_body_part": "Chest",
     "injury_status": "Out",
-    "news_updated": 1795889435217,
+    "news_updated": 1795993844005,
     "position": "TE",
     "practice_participation": null,
     "team": "LAR"
@@ -39711,7 +39711,7 @@
     "full_name": "Ka'imi Fairbairn",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795875932282,
+    "news_updated": 1796009146631,
     "position": "K",
     "practice_participation": null,
     "team": "HOU"
@@ -41232,7 +41232,7 @@
     "full_name": "Wil Lutz",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795917636168,
+    "news_updated": 1796048450845,
     "position": "K",
     "practice_participation": null,
     "team": "DEN"
@@ -42085,9 +42085,9 @@
   },
   "3888": {
     "full_name": "Lucas Patrick",
-    "injury_body_part": "Back",
-    "injury_status": "Questionable",
-    "news_updated": 1795972841636,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1795984543133,
     "position": "G",
     "practice_participation": null,
     "team": "WAS"
@@ -42339,7 +42339,7 @@
     "full_name": "Myles Garrett",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795554349354,
+    "news_updated": 1795977042336,
     "position": "DE",
     "practice_participation": null,
     "team": "LAR"
@@ -42418,9 +42418,9 @@
   },
   "4017": {
     "full_name": "Deshaun Watson",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795875632308,
+    "injury_body_part": "Knee",
+    "injury_status": "Out",
+    "news_updated": 1796067352826,
     "position": "QB",
     "practice_participation": null,
     "team": "CLE"
@@ -42490,9 +42490,9 @@
   },
   "4033": {
     "full_name": "David Njoku",
-    "injury_body_part": "Shoulder",
-    "injury_status": "Questionable",
-    "news_updated": 1795894834041,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1796053251255,
     "position": "TE",
     "practice_participation": null,
     "team": "LAC"
@@ -42501,7 +42501,7 @@
     "full_name": "Christian McCaffrey",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795450217900,
+    "news_updated": 1796020547958,
     "position": "RB",
     "practice_participation": null,
     "team": "SF"
@@ -42510,7 +42510,7 @@
     "full_name": "Alvin Kamara",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795880732758,
+    "news_updated": 1796012745994,
     "position": "RB",
     "practice_participation": null,
     "team": "NO"
@@ -42546,7 +42546,7 @@
     "full_name": "Cooper Kupp",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795875632394,
+    "news_updated": 1796020247838,
     "position": "WR",
     "practice_participation": null,
     "team": "SEA"
@@ -42573,7 +42573,7 @@
     "full_name": "Patrick Mahomes",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795770322978,
+    "news_updated": 1795987844496,
     "position": "QB",
     "practice_participation": null,
     "team": "KC"
@@ -42735,7 +42735,7 @@
     "full_name": "Evan Engram",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795902634877,
+    "news_updated": 1796048450878,
     "position": "TE",
     "practice_participation": null,
     "team": "DEN"
@@ -42771,7 +42771,7 @@
     "full_name": "T.J. Watt",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1792770322435,
+    "news_updated": 1795978842406,
     "position": "LB",
     "practice_participation": null,
     "team": "PIT"
@@ -42967,9 +42967,9 @@
   },
   "4092": {
     "full_name": "Dalvin Tomlinson",
-    "injury_body_part": "Knee",
-    "injury_status": "Questionable",
-    "news_updated": 1795659612326,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1795983943004,
     "position": "DT",
     "practice_participation": null,
     "team": "LAC"
@@ -43428,7 +43428,7 @@
     "full_name": "Samaje Perine",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795565704042,
+    "news_updated": 1796051749488,
     "position": "RB",
     "practice_participation": null,
     "team": "CIN"
@@ -43669,9 +43669,9 @@
   },
   "4177": {
     "full_name": "Mack Hollins",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795810826923,
+    "injury_body_part": "Ankle",
+    "injury_status": "Questionable",
+    "news_updated": 1796058350026,
     "position": "WR",
     "practice_participation": null,
     "team": "NE"
@@ -43851,7 +43851,7 @@
     "full_name": "Aaron Jones Sr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795444517344,
+    "news_updated": 1795989943600,
     "position": "RB",
     "practice_participation": null,
     "team": "MIN"
@@ -43986,7 +43986,7 @@
     "full_name": "George Kittle",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795447517643,
+    "news_updated": 1796021148063,
     "position": "TE",
     "practice_participation": null,
     "team": "SF"
@@ -44067,7 +44067,7 @@
     "full_name": "Harrison Butker",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795975841937,
+    "news_updated": 1795989045344,
     "position": "K",
     "practice_participation": null,
     "team": "KC"
@@ -47298,7 +47298,7 @@
     "full_name": "Austin Ekeler",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795883132972,
+    "news_updated": 1796054451447,
     "position": "RB",
     "practice_participation": null,
     "team": "WAS"
@@ -48864,7 +48864,7 @@
     "full_name": "Lamar Jackson",
     "injury_body_part": "Thumb",
     "injury_status": "IR",
-    "news_updated": 1795110001674,
+    "news_updated": 1796073044575,
     "position": "QB",
     "practice_participation": null,
     "team": "BAL"
@@ -49314,7 +49314,7 @@
     "full_name": "Sam Darnold",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795972541477,
+    "news_updated": 1796077845107,
     "position": "QB",
     "practice_participation": null,
     "team": "SEA"
@@ -49575,7 +49575,7 @@
     "full_name": "Mason Rudolph",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795824928154,
+    "news_updated": 1796049050710,
     "position": "QB",
     "practice_participation": null,
     "team": "PIT"
@@ -49656,7 +49656,7 @@
     "full_name": "Calvin Ridley",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795413914001,
+    "news_updated": 1796022048131,
     "position": "WR",
     "practice_participation": null,
     "team": "TEN"
@@ -49674,7 +49674,7 @@
     "full_name": "DJ Moore",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795757722086,
+    "news_updated": 1795990844680,
     "position": "WR",
     "practice_participation": null,
     "team": "BUF"
@@ -49683,7 +49683,7 @@
     "full_name": "Josh Allen",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795770323009,
+    "news_updated": 1795990244847,
     "position": "QB",
     "practice_participation": null,
     "team": "BUF"
@@ -49764,7 +49764,7 @@
     "full_name": "Mike Gesicki",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795533647026,
+    "news_updated": 1796054449746,
     "position": "TE",
     "practice_participation": null,
     "team": "CIN"
@@ -49780,9 +49780,9 @@
   },
   "4995": {
     "full_name": "Ian Thomas",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795487721278,
+    "injury_body_part": "Ankle",
+    "injury_status": "Questionable",
+    "news_updated": 1796057451718,
     "position": "TE",
     "practice_participation": null,
     "team": "LV"
@@ -49836,7 +49836,7 @@
     "full_name": "Dalton Schultz",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795876232311,
+    "news_updated": 1796015446401,
     "position": "TE",
     "practice_participation": null,
     "team": "HOU"
@@ -49926,7 +49926,7 @@
     "full_name": "Mark Andrews",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795899034379,
+    "news_updated": 1796012446106,
     "position": "TE",
     "practice_participation": null,
     "team": "BAL"
@@ -50041,9 +50041,9 @@
   },
   "5025": {
     "full_name": "Ronnie Harrison Jr.",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795972241619,
+    "injury_body_part": "Wrist",
+    "injury_status": "Questionable",
+    "news_updated": 1795986943336,
     "position": "DB",
     "practice_participation": null,
     "team": "MIA"
@@ -50232,7 +50232,7 @@
     "full_name": "Courtland Sutton",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795822527849,
+    "news_updated": 1796048450935,
     "position": "WR",
     "practice_participation": null,
     "team": "DEN"
@@ -50428,9 +50428,9 @@
   },
   "5067": {
     "full_name": "Arden Key",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1794695714599,
+    "injury_body_part": "Calf",
+    "injury_status": "Questionable",
+    "news_updated": 1795985143039,
     "position": "DE",
     "practice_participation": null,
     "team": "IND"
@@ -50673,7 +50673,7 @@
     "full_name": "Daniel Carlson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795901434682,
+    "news_updated": 1796036449563,
     "position": "K",
     "practice_participation": null,
     "team": "MIA"
@@ -50698,8 +50698,8 @@
   },
   "5098": {
     "full_name": "Siran Neal",
-    "injury_body_part": "Knee",
-    "injury_status": "Questionable",
+    "injury_body_part": null,
+    "injury_status": null,
     "news_updated": 1795821329157,
     "position": "CB",
     "practice_participation": null,
@@ -50853,7 +50853,7 @@
     "full_name": "Jason Sanders",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795883732969,
+    "news_updated": 1796035249801,
     "position": "K",
     "practice_participation": null,
     "team": "NYJ"
@@ -51447,7 +51447,7 @@
     "full_name": "Eddy Pineiro",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795480520398,
+    "news_updated": 1796021148049,
     "position": "K",
     "practice_participation": null,
     "team": "SF"
@@ -55279,8 +55279,8 @@
   },
   "5652": {
     "full_name": "Ian Park",
-    "injury_body_part": "Coach's Decision",
-    "injury_status": "Out",
+    "injury_body_part": null,
+    "injury_status": null,
     "news_updated": 1795479619894,
     "position": "G",
     "practice_participation": null,
@@ -56874,7 +56874,7 @@
     "full_name": "Devin Bush",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1790127910527,
+    "news_updated": 1796005845723,
     "position": "LB",
     "practice_participation": null,
     "team": "CHI"
@@ -56883,7 +56883,7 @@
     "full_name": "T.J. Hockenson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795438816855,
+    "news_updated": 1795999244254,
     "position": "TE",
     "practice_participation": null,
     "team": "MIN"
@@ -56892,7 +56892,7 @@
     "full_name": "DK Metcalf",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795825828235,
+    "news_updated": 1796049050680,
     "position": "WR",
     "practice_participation": null,
     "team": "PIT"
@@ -56928,7 +56928,7 @@
     "full_name": "Josh Jacobs",
     "injury_body_part": "Finger",
     "injury_status": "Out",
-    "news_updated": 1795971042622,
+    "news_updated": 1796077546734,
     "position": "RB",
     "practice_participation": null,
     "team": "GB"
@@ -57061,9 +57061,9 @@
   },
   "5865": {
     "full_name": "Dre'Mont Jones",
-    "injury_body_part": "Undisclosed",
-    "injury_status": "Questionable",
-    "news_updated": 1794764129391,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1795982742849,
     "position": "DE",
     "practice_participation": null,
     "team": "NE"
@@ -57117,10 +57117,10 @@
     "full_name": "Daniel Jones",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795971941483,
+    "news_updated": 1796064950669,
     "position": "QB",
     "practice_participation": null,
-    "team": null
+    "team": "ATL"
   },
   "5871": {
     "full_name": "Zach Allen",
@@ -57133,9 +57133,9 @@
   },
   "5872": {
     "full_name": "Deebo Samuel Sr.",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795448717930,
+    "injury_body_part": "Shoulder",
+    "injury_status": "Questionable",
+    "news_updated": 1796073944747,
     "position": "WR",
     "practice_participation": null,
     "team": "SF"
@@ -57324,7 +57324,7 @@
     "full_name": "David Montgomery",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795878632552,
+    "news_updated": 1796007046409,
     "position": "RB",
     "practice_participation": null,
     "team": "HOU"
@@ -57828,7 +57828,7 @@
     "full_name": "Jakobi Meyers",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795895734047,
+    "news_updated": 1796022647872,
     "position": "WR",
     "practice_participation": null,
     "team": "JAX"
@@ -58017,7 +58017,7 @@
     "full_name": "Tony Pollard",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795881932877,
+    "news_updated": 1796021748296,
     "position": "RB",
     "practice_participation": null,
     "team": "TEN"
@@ -58269,7 +58269,7 @@
     "full_name": "Justice Hill",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795895734045,
+    "news_updated": 1796051149395,
     "position": "RB",
     "practice_participation": null,
     "team": "BAL"
@@ -58674,7 +58674,7 @@
     "full_name": "Ty Johnson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795820427761,
+    "news_updated": 1795997145440,
     "position": "RB",
     "practice_participation": null,
     "team": "BUF"
@@ -58816,9 +58816,9 @@
   },
   "6056": {
     "full_name": "Dre Greenlaw",
-    "injury_body_part": "Neck",
-    "injury_status": "Questionable",
-    "news_updated": 1795830928875,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1795983342900,
     "position": "LB",
     "practice_participation": null,
     "team": "SF"
@@ -59079,7 +59079,7 @@
     "full_name": "Matt Gay",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795488021957,
+    "news_updated": 1796057451707,
     "position": "K",
     "practice_participation": null,
     "team": "LV"
@@ -59466,7 +59466,7 @@
     "full_name": "Devin Singletary",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795886733234,
+    "news_updated": 1796055649858,
     "position": "RB",
     "practice_participation": null,
     "team": "NYG"
@@ -60969,7 +60969,7 @@
     "full_name": "Cam Lewis",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795494322484,
+    "news_updated": 1796006445219,
     "position": "CB",
     "practice_participation": null,
     "team": "CHI"
@@ -62787,7 +62787,7 @@
     "full_name": "Joey Slye",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795970441498,
+    "news_updated": 1796022348049,
     "position": "K",
     "practice_participation": null,
     "team": "TEN"
@@ -64785,16 +64785,16 @@
     "full_name": "Tua Tagovailoa",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795898435783,
+    "news_updated": 1796078145130,
     "position": "QB",
     "practice_participation": null,
     "team": null
   },
   "6770": {
     "full_name": "Joe Burrow",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795532747012,
+    "injury_body_part": "Ankle",
+    "injury_status": "Questionable",
+    "news_updated": 1796070651572,
     "position": "QB",
     "practice_participation": null,
     "team": "CIN"
@@ -64902,7 +64902,7 @@
     "full_name": "Jerry Jeudy",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794794132444,
+    "news_updated": 1796058351511,
     "position": "WR",
     "practice_participation": null,
     "team": "CLE"
@@ -65001,7 +65001,7 @@
     "full_name": "Justin Jefferson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795443917419,
+    "news_updated": 1796009445315,
     "position": "WR",
     "practice_participation": null,
     "team": "MIN"
@@ -65064,7 +65064,7 @@
     "full_name": "Tee Higgins",
     "injury_body_part": "Hamstring",
     "injury_status": "Out",
-    "news_updated": 1795971041333,
+    "news_updated": 1796069751401,
     "position": "WR",
     "practice_participation": null,
     "team": "CIN"
@@ -65082,7 +65082,7 @@
     "full_name": "Brandon Aiyuk",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795959040129,
+    "news_updated": 1796071844479,
     "position": "WR",
     "practice_participation": null,
     "team": "WAS"
@@ -65181,7 +65181,7 @@
     "full_name": "Jonathan Taylor",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795893034000,
+    "news_updated": 1795999846451,
     "position": "RB",
     "practice_participation": null,
     "team": "IND"
@@ -65215,8 +65215,8 @@
   },
   "6817": {
     "full_name": "Noah Igbinoghene",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1788292222845,
     "position": "CB",
     "practice_participation": null,
@@ -65235,7 +65235,7 @@
     "full_name": "Michael Pittman Jr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795827328309,
+    "news_updated": 1796049050651,
     "position": "WR",
     "practice_participation": null,
     "team": "PIT"
@@ -65251,9 +65251,9 @@
   },
   "6821": {
     "full_name": "Austin Jackson",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1785272461062,
+    "injury_body_part": "Knee",
+    "injury_status": "Questionable",
+    "news_updated": 1795982742875,
     "position": "T",
     "practice_participation": null,
     "team": "MIA"
@@ -65316,7 +65316,7 @@
     "full_name": "AJ Dillon",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794156919427,
+    "news_updated": 1796077545144,
     "position": "RB",
     "practice_participation": null,
     "team": "CAR"
@@ -65638,8 +65638,8 @@
   },
   "6864": {
     "full_name": "Khalid Kareem",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Coach's Decision",
+    "injury_status": "Out",
     "news_updated": 1795393210843,
     "position": "DE",
     "practice_participation": null,
@@ -65685,7 +65685,7 @@
     "full_name": "Adam Trautman",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795918536338,
+    "news_updated": 1796048450862,
     "position": "TE",
     "practice_participation": null,
     "team": "DEN"
@@ -66147,7 +66147,7 @@
     "news_updated": 1795944040607,
     "position": "WR",
     "practice_participation": null,
-    "team": null
+    "team": "PIT"
   },
   "6921": {
     "full_name": "Josh Uche",
@@ -67044,7 +67044,7 @@
     "full_name": "Rico Dowdle",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795825528306,
+    "news_updated": 1796049050689,
     "position": "RB",
     "practice_participation": null,
     "team": "PIT"
@@ -67060,9 +67060,9 @@
   },
   "7023": {
     "full_name": "Willie Gay Jr.",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1793234425427,
+    "injury_body_part": "Neck",
+    "injury_status": "Questionable",
+    "news_updated": 1795987543472,
     "position": "LB",
     "practice_participation": null,
     "team": "MIA"
@@ -67182,7 +67182,7 @@
     "news_updated": 1795914636051,
     "position": "WR",
     "practice_participation": null,
-    "team": null
+    "team": "MIN"
   },
   "7040": {
     "full_name": "Evan Weaver",
@@ -67206,7 +67206,7 @@
     "full_name": "Tyler Bass",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795830928860,
+    "news_updated": 1795997745612,
     "position": "K",
     "practice_participation": null,
     "team": "BUF"
@@ -67269,7 +67269,7 @@
     "full_name": "Jauan Jennings",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795443917433,
+    "news_updated": 1796078745405,
     "position": "WR",
     "practice_participation": null,
     "team": "MIN"
@@ -67281,7 +67281,7 @@
     "news_updated": 1795592707364,
     "position": "TE",
     "practice_participation": null,
-    "team": null
+    "team": "SF"
   },
   "7051": {
     "full_name": "Grayland Arnold",
@@ -68590,9 +68590,9 @@
   },
   "7204": {
     "full_name": "Reggie Gilliam",
-    "injury_body_part": "Knee",
-    "injury_status": "Questionable",
-    "news_updated": 1795827028556,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1795983042789,
     "position": "RB",
     "practice_participation": null,
     "team": "NE"
@@ -69887,7 +69887,7 @@
   "7346": {
     "full_name": "Christian Rozeboom",
     "injury_body_part": "Finger",
-    "injury_status": "IR",
+    "injury_status": "Questionable",
     "news_updated": 1795661412683,
     "position": "LB",
     "practice_participation": null,
@@ -71400,7 +71400,7 @@
     "full_name": "Trevor Lawrence",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795884933251,
+    "news_updated": 1796022348039,
     "position": "QB",
     "practice_participation": null,
     "team": "JAX"
@@ -71418,7 +71418,7 @@
     "full_name": "Jaylen Waddle",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795822527839,
+    "news_updated": 1796048450949,
     "position": "WR",
     "practice_participation": null,
     "team": "DEN"
@@ -71427,7 +71427,7 @@
     "full_name": "Mac Jones",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795819527578,
+    "news_updated": 1796020547970,
     "position": "QB",
     "practice_participation": null,
     "team": "SF"
@@ -71497,9 +71497,9 @@
   },
   "7535": {
     "full_name": "Hunter Long",
-    "injury_body_part": "Ankle",
-    "injury_status": "Questionable",
-    "news_updated": 1795827328298,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1795983642894,
     "position": "TE",
     "practice_participation": null,
     "team": "ARI"
@@ -71571,7 +71571,7 @@
     "full_name": "Travis Etienne Jr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795880132797,
+    "news_updated": 1795997145428,
     "position": "RB",
     "practice_participation": null,
     "team": "NO"
@@ -71652,7 +71652,7 @@
     "full_name": "Kyle Pitts Sr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795856730830,
+    "news_updated": 1795991743854,
     "position": "TE",
     "practice_participation": null,
     "team": "ATL"
@@ -71742,7 +71742,7 @@
     "full_name": "Ja'Marr Chase",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795531546874,
+    "news_updated": 1795998346234,
     "position": "WR",
     "practice_participation": null,
     "team": "CIN"
@@ -71760,7 +71760,7 @@
     "full_name": "Kenny Gainwell",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795920936358,
+    "news_updated": 1796056549984,
     "position": "RB",
     "practice_participation": null,
     "team": "TB"
@@ -71778,7 +71778,7 @@
     "full_name": "Nico Collins",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795876532411,
+    "news_updated": 1796009145142,
     "position": "WR",
     "practice_participation": null,
     "team": "HOU"
@@ -71794,9 +71794,9 @@
   },
   "7571": {
     "full_name": "Rashod Bateman",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795897534316,
+    "injury_body_part": "Undisclosed",
+    "injury_status": "Questionable",
+    "news_updated": 1795986342967,
     "position": "WR",
     "practice_participation": null,
     "team": "BAL"
@@ -71976,7 +71976,7 @@
     "full_name": "Tylan Wallace",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794968448267,
+    "news_updated": 1796058351491,
     "position": "WR",
     "practice_participation": null,
     "team": "CLE"
@@ -72012,7 +72012,7 @@
     "full_name": "Pat Freiermuth",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795902634893,
+    "news_updated": 1796049050642,
     "position": "TE",
     "practice_participation": null,
     "team": "PIT"
@@ -72102,7 +72102,7 @@
     "full_name": "Rhamondre Stevenson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795718117958,
+    "news_updated": 1796051450877,
     "position": "RB",
     "practice_participation": null,
     "team": "NE"
@@ -72334,18 +72334,18 @@
   },
   "7637": {
     "full_name": "Zaven Collins",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1792349157971,
+    "injury_body_part": "Groin",
+    "injury_status": "Questionable",
+    "news_updated": 1795996244296,
     "position": "LB",
     "practice_participation": null,
     "team": "ARI"
   },
   "7638": {
     "full_name": "Alijah Vera-Tucker",
-    "injury_body_part": "Hamstring",
-    "injury_status": "Questionable",
-    "news_updated": 1795916736175,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1795984243031,
     "position": "OL",
     "practice_participation": null,
     "team": "NE"
@@ -72514,9 +72514,9 @@
   },
   "7657": {
     "full_name": "Walker Little",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795832729284,
+    "injury_body_part": "Knee",
+    "injury_status": "Out",
+    "news_updated": 1796058950201,
     "position": "T",
     "practice_participation": null,
     "team": "JAX"
@@ -72577,9 +72577,9 @@
   },
   "7664": {
     "full_name": "Christian Barmore",
-    "injury_body_part": "Knee",
-    "injury_status": "Questionable",
-    "news_updated": 1795831228635,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1795982742842,
     "position": "DT",
     "practice_participation": null,
     "team": "NE"
@@ -73558,9 +73558,9 @@
   },
   "7770": {
     "full_name": "Patrick Johnson",
-    "injury_body_part": "Neck",
-    "injury_status": "Questionable",
-    "news_updated": 1795917036328,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1795998644577,
     "position": "LB",
     "practice_participation": null,
     "team": "LV"
@@ -73668,7 +73668,7 @@
     "full_name": "Isaiah McDuffie",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794451530283,
+    "news_updated": 1795980643010,
     "position": "LB",
     "practice_participation": null,
     "team": "GB"
@@ -73938,7 +73938,7 @@
     "full_name": "Simi Fehoko",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795539947736,
+    "news_updated": 1796055652028,
     "position": "WR",
     "practice_participation": null,
     "team": "ARI"
@@ -74181,7 +74181,7 @@
     "full_name": "Evan McPherson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795569603772,
+    "news_updated": 1795998346171,
     "position": "K",
     "practice_participation": null,
     "team": "CIN"
@@ -74206,9 +74206,9 @@
   },
   "7841": {
     "full_name": "Jamien Sherwood",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795496722476,
+    "injury_body_part": "Foot",
+    "injury_status": "Questionable",
+    "news_updated": 1795984243048,
     "position": "LB",
     "practice_participation": null,
     "team": "NYJ"
@@ -74946,7 +74946,7 @@
     "full_name": "Riley Patterson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795480520406,
+    "news_updated": 1796005246117,
     "position": "K",
     "practice_participation": null,
     "team": "BAL"
@@ -76629,7 +76629,7 @@
     "full_name": "Jake Ferguson",
     "injury_body_part": "Knee",
     "injury_status": "Out",
-    "news_updated": 1795635310768,
+    "news_updated": 1796067051152,
     "position": "TE",
     "practice_participation": null,
     "team": "DAL"
@@ -76647,7 +76647,7 @@
     "full_name": "Drake London",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794856537988,
+    "news_updated": 1795998644095,
     "position": "WR",
     "practice_participation": null,
     "team": "ATL"
@@ -76735,9 +76735,9 @@
   },
   "8122": {
     "full_name": "Zonovan Knight",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795407011565,
+    "injury_body_part": "Back",
+    "injury_status": "Out",
+    "news_updated": 1796079345264,
     "position": "RB",
     "practice_participation": null,
     "team": "ARI"
@@ -76773,19 +76773,19 @@
     "full_name": "Charlie Kolar",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795485621352,
+    "news_updated": 1796053251240,
     "position": "TE",
     "practice_participation": null,
     "team": "LAC"
   },
   "8129": {
     "full_name": "Dameon Pierce",
-    "injury_body_part": "Undisclosed",
-    "injury_status": "Questionable",
-    "news_updated": 1794119716732,
+    "injury_body_part": null,
+    "injury_status": null,
+    "news_updated": 1796067952519,
     "position": "RB",
     "practice_participation": null,
-    "team": null
+    "team": "CHI"
   },
   "813": {
     "full_name": "Nate Solder",
@@ -76800,7 +76800,7 @@
     "full_name": "Trey McBride",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795875632423,
+    "news_updated": 1796055351063,
     "position": "TE",
     "practice_participation": null,
     "team": "ARI"
@@ -76809,7 +76809,7 @@
     "full_name": "Isaiah Likely",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795888833515,
+    "news_updated": 1795999246408,
     "position": "TE",
     "practice_participation": null,
     "team": "NYG"
@@ -76818,7 +76818,7 @@
     "full_name": "Tyler Allgeier",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795400410876,
+    "news_updated": 1796055351052,
     "position": "RB",
     "practice_participation": null,
     "team": "ARI"
@@ -76827,16 +76827,16 @@
     "full_name": "Khalil Shakir",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795758622166,
+    "news_updated": 1795990844669,
     "position": "WR",
     "practice_participation": null,
     "team": "BUF"
   },
   "8135": {
     "full_name": "Treylon Burks",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795883132960,
+    "injury_body_part": "Hip",
+    "injury_status": "Questionable",
+    "news_updated": 1796071252938,
     "position": "WR",
     "practice_participation": null,
     "team": "WAS"
@@ -76845,7 +76845,7 @@
     "full_name": "Rachaad White",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795883132994,
+    "news_updated": 1796054751111,
     "position": "RB",
     "practice_participation": null,
     "team": "WAS"
@@ -76863,7 +76863,7 @@
     "full_name": "James Cook III",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795770323020,
+    "news_updated": 1795990245128,
     "position": "RB",
     "practice_participation": null,
     "team": "BUF"
@@ -76908,7 +76908,7 @@
     "full_name": "Chris Olave",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795881632741,
+    "news_updated": 1795998344078,
     "position": "WR",
     "practice_participation": null,
     "team": "NO"
@@ -76926,7 +76926,7 @@
     "full_name": "Garrett Wilson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795883132912,
+    "news_updated": 1796034349256,
     "position": "WR",
     "practice_participation": null,
     "team": "NYJ"
@@ -76980,7 +76980,7 @@
     "full_name": "Kenneth Walker III",
     "injury_body_part": "Groin",
     "injury_status": "Out",
-    "news_updated": 1795626009903,
+    "news_updated": 1796076945256,
     "position": "RB",
     "practice_participation": null,
     "team": "KC"
@@ -77016,7 +77016,7 @@
     "full_name": "Breece Hall",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795899634407,
+    "news_updated": 1796034049513,
     "position": "RB",
     "practice_participation": null,
     "team": "NYJ"
@@ -77061,7 +77061,7 @@
     "full_name": "Malik Willis",
     "injury_body_part": "Groin",
     "injury_status": "IR",
-    "news_updated": 1795454717088,
+    "news_updated": 1796060450259,
     "position": "QB",
     "practice_participation": null,
     "team": "MIA"
@@ -77097,7 +77097,7 @@
     "full_name": "Christian Watson",
     "injury_body_part": "Concussion",
     "injury_status": "Out",
-    "news_updated": 1795973441735,
+    "news_updated": 1796076645089,
     "position": "WR",
     "practice_participation": null,
     "team": "GB"
@@ -77142,7 +77142,7 @@
     "full_name": "Greg Dulcich",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795875632334,
+    "news_updated": 1796036449585,
     "position": "TE",
     "practice_participation": null,
     "team": "MIA"
@@ -77223,7 +77223,7 @@
     "full_name": "Jalen Nailor",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795487422114,
+    "news_updated": 1796057451729,
     "position": "WR",
     "practice_participation": null,
     "team": "LV"
@@ -77250,7 +77250,7 @@
     "full_name": "Brock Purdy",
     "injury_body_part": "Ankle",
     "injury_status": "Out",
-    "news_updated": 1795973141630,
+    "news_updated": 1796073944800,
     "position": "QB",
     "practice_participation": null,
     "team": "SF"
@@ -77475,7 +77475,7 @@
     "full_name": "Tyler Badie",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795917936257,
+    "news_updated": 1796048450966,
     "position": "RB",
     "practice_participation": null,
     "team": "DEN"
@@ -77502,7 +77502,7 @@
     "full_name": "Chig Okonkwo",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795883433056,
+    "news_updated": 1796054451461,
     "position": "TE",
     "practice_participation": null,
     "team": "WAS"
@@ -77610,7 +77610,7 @@
     "full_name": "Velus Jones Jr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795944640531,
+    "news_updated": 1795983642875,
     "position": "WR",
     "practice_participation": null,
     "team": "SEA"
@@ -77655,7 +77655,7 @@
     "full_name": "Jaylen Warren",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795825528286,
+    "news_updated": 1796049050699,
     "position": "RB",
     "practice_participation": null,
     "team": "PIT"
@@ -77907,7 +77907,7 @@
     "full_name": "Cameron Dicker",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795894834024,
+    "news_updated": 1796053851782,
     "position": "K",
     "practice_participation": null,
     "team": "LAC"
@@ -78122,8 +78122,8 @@
   "8282": {
     "full_name": "Delarrin Turner-Yell",
     "injury_body_part": "Wrist",
-    "injury_status": "Questionable",
-    "news_updated": 1795976742145,
+    "injury_status": "IR",
+    "news_updated": 1795987843542,
     "position": "DB",
     "practice_participation": null,
     "team": "ATL"
@@ -78589,9 +78589,9 @@
   },
   "8333": {
     "full_name": "Alontae Taylor",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1792338056303,
+    "injury_body_part": "Neck",
+    "injury_status": "Questionable",
+    "news_updated": 1795984843239,
     "position": "DB",
     "practice_participation": null,
     "team": "TEN"
@@ -78600,7 +78600,7 @@
     "full_name": "Malcolm Rodriguez",
     "injury_body_part": "Ankle",
     "injury_status": "Questionable",
-    "news_updated": 1795726218828,
+    "news_updated": 1795978542472,
     "position": "LB",
     "practice_participation": null,
     "team": "DET"
@@ -78733,9 +78733,9 @@
   },
   "8349": {
     "full_name": "Jake Hansen",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1794969048222,
+    "injury_body_part": "Back",
+    "injury_status": "Questionable",
+    "news_updated": 1795981542892,
     "position": "LB",
     "practice_participation": null,
     "team": "HOU"
@@ -79032,7 +79032,7 @@
     "full_name": "Cobie Durant",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1792883760758,
+    "news_updated": 1795977342221,
     "position": "DB",
     "practice_participation": null,
     "team": "DAL"
@@ -79266,7 +79266,7 @@
     "full_name": "Jordan Mason",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795444517334,
+    "news_updated": 1796012145467,
     "position": "RB",
     "practice_participation": null,
     "team": "MIN"
@@ -79599,7 +79599,7 @@
     "full_name": "Ed Ingram",
     "injury_body_part": "Shoulder",
     "injury_status": "Questionable",
-    "news_updated": 1791130845587,
+    "news_updated": 1795992343883,
     "position": "G",
     "practice_participation": null,
     "team": "HOU"
@@ -79624,8 +79624,8 @@
   },
   "8455": {
     "full_name": "Joshua Ezeudu",
-    "injury_body_part": null,
-    "injury_status": null,
+    "injury_body_part": "Foot",
+    "injury_status": "Questionable",
     "news_updated": 1787706642345,
     "position": "OL",
     "practice_participation": null,
@@ -80097,7 +80097,7 @@
     "news_updated": 1793659849104,
     "position": "DB",
     "practice_participation": null,
-    "team": null
+    "team": "TEN"
   },
   "8507": {
     "full_name": "Marquis Hayes",
@@ -81435,7 +81435,7 @@
     "full_name": "Rashid Shaheed",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794815135601,
+    "news_updated": 1796020247826,
     "position": "WR",
     "practice_participation": null,
     "team": "SEA"
@@ -83820,7 +83820,7 @@
     "full_name": "Chase Brown",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795532146861,
+    "news_updated": 1795997745558,
     "position": "RB",
     "practice_participation": null,
     "team": "CIN"
@@ -83865,7 +83865,7 @@
     "full_name": "Anthony Richardson Sr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795975841937,
+    "news_updated": 1795999545412,
     "position": "QB",
     "practice_participation": null,
     "team": "IND"
@@ -83935,9 +83935,9 @@
   },
   "9480": {
     "full_name": "Brenton Strange",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795896934329,
+    "injury_body_part": "Concussion",
+    "injury_status": "Out",
+    "news_updated": 1796022948290,
     "position": "TE",
     "practice_participation": null,
     "team": "JAX"
@@ -83955,7 +83955,7 @@
     "full_name": "Michael Mayer",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795487422403,
+    "news_updated": 1796057151250,
     "position": "TE",
     "practice_participation": null,
     "team": "LV"
@@ -84000,7 +84000,7 @@
     "full_name": "Jaxon Smith-Njigba",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795875632401,
+    "news_updated": 1796020247848,
     "position": "WR",
     "practice_participation": null,
     "team": "SEA"
@@ -84054,7 +84054,7 @@
     "full_name": "Marvin Mims Jr.",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795918236260,
+    "news_updated": 1796048450905,
     "position": "WR",
     "practice_participation": null,
     "team": "DEN"
@@ -84117,7 +84117,7 @@
     "full_name": "Josh Downs",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795758022153,
+    "news_updated": 1795989044974,
     "position": "WR",
     "practice_participation": null,
     "team": "KC"
@@ -84126,7 +84126,7 @@
     "full_name": "DeMario Douglas",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795810826923,
+    "news_updated": 1796051450868,
     "position": "WR",
     "practice_participation": null,
     "team": "NE"
@@ -84135,7 +84135,7 @@
     "full_name": "Tank Dell",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795876832395,
+    "news_updated": 1796055349882,
     "position": "WR",
     "practice_participation": null,
     "team": "HOU"
@@ -84198,7 +84198,7 @@
     "full_name": "Bijan Robinson",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1794788432941,
+    "news_updated": 1795989044984,
     "position": "RB",
     "practice_participation": null,
     "team": "ATL"
@@ -84349,9 +84349,9 @@
   },
   "9753": {
     "full_name": "Zach Charbonnet",
-    "injury_body_part": null,
-    "injury_status": null,
-    "news_updated": 1795875632391,
+    "injury_body_part": "Shoulder",
+    "injury_status": "Questionable",
+    "news_updated": 1796019648092,
     "position": "RB",
     "practice_participation": null,
     "team": "SEA"
@@ -84360,7 +84360,7 @@
     "full_name": "Quentin Johnston",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795894233962,
+    "news_updated": 1796052951430,
     "position": "WR",
     "practice_participation": null,
     "team": "LAC"
@@ -84387,7 +84387,7 @@
     "full_name": "C.J. Stroud",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795879232659,
+    "news_updated": 1796006446422,
     "position": "QB",
     "practice_participation": null,
     "team": "HOU"
@@ -84486,7 +84486,7 @@
     "full_name": "Zay Flowers",
     "injury_body_part": null,
     "injury_status": null,
-    "news_updated": 1795896634154,
+    "news_updated": 1796002545694,
     "position": "WR",
     "practice_participation": null,
     "team": "BAL"
